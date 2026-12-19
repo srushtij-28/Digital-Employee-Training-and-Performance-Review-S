@@ -1,0 +1,36 @@
+1. Features
+- Register and manage employees.
+- Add and manage training programs.
+- Enroll employees in training programs.
+- Track training completion status.
+- Record employee assessment scores.
+- Calculate average assessment performance.
+- Conduct employee performance reviews.
+- Maintain employee skill records.
+- Search employees by name or department.
+- View pending and completed training.
+- Generate employee performance reports.
+- Export reports to CSV.
+- Store information in JSON files.
+
+2. Project Structure
+Employee_Training_Performance_System/
+│
+├── data/
+│   ├── employees.json
+│   ├── trainings.json
+│   ├── enrollments.json
+│   └── reviews.json
+│
+├── reports/
+│   └── .gitkeep
+│
+├── employee_system/
+│   ├── __init__.py
+│   ├── storage.py
+│   └── manager.py
+│
+├── main.py
+├── requirements.txt
+├── .gitignore
+└── README.md
